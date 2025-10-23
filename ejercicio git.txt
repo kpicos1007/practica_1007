@@ -1,0 +1,4 @@
+comandos git
+gh-version //
+cmdkey //list
+cmdkey/delete:
